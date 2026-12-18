@@ -1,0 +1,6 @@
+{
+  "name": "VerbalAce EA - Executive Assessment Verbal Mastery",
+  "description": "Targeted coursework, interactive drills, real 14-question adaptive exam simulator, and pacing analytics for the Executive Assessment Verbal section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
